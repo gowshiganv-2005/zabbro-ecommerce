@@ -499,8 +499,8 @@ a:hover,a:focus{color: #003380}
 .works-arc-title{color:#0f172a;font-family:Butler,sans-serif;font-weight:700;font-size:0.95rem;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .works-arc-tag{font-size:0.65rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#0047ab;background:rgba(0,71,171,0.08);padding:0.22rem 0.6rem;border-radius:999px;white-space:nowrap;flex-shrink:0}
 @media (hover: hover) and (pointer: fine){.works-arc-card:hover .works-arc-shot img{transform:scale(1.04)}}
-@media (max-width:1023.98px){.works-arc-viewport{height:275px}.works-arc-card{width:260px;height:198px;border-radius:14px}.works-arc-meta{padding:0.55rem 0.8rem}.works-arc-title{font-size:0.85rem}.works-arc-tag{font-size:0.6rem}}
-@media (max-width:639.98px){.works-arc-viewport{height:220px}.works-arc-card{width:200px;height:156px;border-radius:12px}.works-arc-meta{padding:0.45rem 0.65rem}.works-arc-title{font-size:0.78rem}.works-arc-tag{display:none}}
+@media (max-width:1023.98px){.works-arc-viewport{height:310px}.works-arc-card{width:270px;height:230px;border-radius:14px}.works-arc-meta{padding:0.6rem 0.85rem}.works-arc-title{font-size:0.88rem}.works-arc-tag{font-size:0.6rem}}
+@media (max-width:639.98px){.works-arc-viewport{height:400px}.works-arc-card{width:270px;height:325px;border-radius:16px}.works-arc-meta{padding:0.7rem 0.9rem}.works-arc-title{font-size:0.92rem}.works-arc-tag{display:inline-flex;font-size:0.62rem}}
 @media (prefers-reduced-motion:reduce){.works-arc-viewport{overflow-x:auto;justify-content:flex-start;padding:1rem}.works-arc-track{position:static;display:flex;gap:1rem;width:max-content}.works-arc-card{position:relative;transform:none !important;opacity:1 !important;visibility:visible !important}}
 
 /* GSAP Scroll Progress Bar */
@@ -543,3 +543,43 @@ a:hover,a:focus{color: #003380}
 
 .testimonial-avatar{width:60px;height:60px;border-radius:0.5em;background:linear-gradient(135deg,#0047ab 0%,#1d6ae5 100%);color:#fff;font-family:Butler,sans-serif;font-weight:700;font-size:1.15rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;letter-spacing:0.03em}
 .testimonial-stars{color:#f59e0b;font-size:0.85rem;letter-spacing:2px;margin-bottom:0.6rem}
+
+/* Mobile Hero Carousel — Moderate, balanced height (overrides HTML height="810") */
+@media (max-width: 991.98px) {
+  #header-carousel .carousel-item > img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+  }
+}
+@media (max-width: 767.98px) {
+  #header-carousel .carousel-item > img {
+    height: 410px;
+  }
+  #header-carousel .carousel-caption {
+    padding: 1.25rem 1rem;
+  }
+  #header-carousel .carousel-caption h3 {
+    font-size: 0.9rem;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.55rem !important;
+  }
+  #header-carousel .carousel-caption h1 {
+    font-size: 1.55rem !important;
+    line-height: 1.25;
+    margin-bottom: 1rem !important;
+  }
+  #header-carousel .carousel-caption .btn {
+    padding: 0.6rem 1.25rem;
+    font-size: 0.85rem;
+  }
+}
+@media (max-width: 480px) {
+  #header-carousel .carousel-item > img {
+    height: 350px;
+  }
+  #header-carousel .carousel-caption h1 {
+    font-size: 1.38rem !important;
+  }
+}

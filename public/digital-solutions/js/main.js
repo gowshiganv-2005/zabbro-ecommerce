@@ -137,10 +137,10 @@
             var cardW = 340, minScale = 0.62, maxScale = 1, gap = 22, beta = 0.45, scaleExp = 2.0;
             var viewHalf = Math.max(340, w * 0.48), curveZ = 190, maxRot = 16, persp = 1400;
             if (w < 640) {
-                cardW = 200; minScale = 0.68; gap = 14; beta = 0.65; scaleExp = 1.6;
-                viewHalf = Math.max(200, w * 0.54); curveZ = 60; maxRot = 8; persp = 950;
+                cardW = 270; minScale = 0.78; gap = 16; beta = 0.55; scaleExp = 1.5;
+                viewHalf = Math.max(250, w * 0.58); curveZ = 75; maxRot = 8; persp = 1000;
             } else if (w < 1024) {
-                cardW = 260; minScale = 0.64; gap = 16; beta = 0.55; scaleExp = 1.8;
+                cardW = 270; minScale = 0.66; gap = 18; beta = 0.55; scaleExp = 1.8;
                 viewHalf = Math.max(330, w * 0.5); curveZ = 125; maxRot = 12; persp = 1150;
             }
             cfg = {
