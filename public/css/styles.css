@@ -5247,26 +5247,27 @@ table {
 
 @media (max-width: 640px) {
   .hudson-folio-entries {
-    gap: 10px;
-    padding: 0 12px;
+    flex-direction: column;
+    gap: 16px;
+    padding: 0 16px;
     box-sizing: border-box;
   }
   .hudson-entry {
-    width: calc(50% - 5px);
-    border-radius: var(--radius-md, 10px);
+    width: 100%;
+    border-radius: var(--radius-md, 12px);
     overflow: hidden;
   }
   .hudson-entry-link {
-    aspect-ratio: 1 / 1;
-    border-radius: var(--radius-md, 10px);
+    aspect-ratio: 16 / 10;
+    border-radius: var(--radius-md, 12px);
   }
   .hudson-entry-title {
-    font-size: 0.95rem;
-    margin: 0 0 4px;
+    font-size: 1.15rem;
+    margin: 0 0 6px;
   }
   .hudson-entry-cat {
-    font-size: 0.72rem;
-    line-height: 1.3;
+    font-size: 0.85rem;
+    line-height: 1.4;
   }
   .hudson-section-header::before {
     font-size: 5rem;
@@ -5275,21 +5276,21 @@ table {
 
 @media (max-width: 380px) {
   .hudson-folio-entries {
-    gap: 8px;
-    padding: 0 8px;
+    gap: 14px;
+    padding: 0 12px;
   }
   .hudson-entry {
-    width: calc(50% - 4px);
-    border-radius: 8px;
+    width: 100%;
+    border-radius: 10px;
   }
   .hudson-entry-link {
-    border-radius: 8px;
+    border-radius: 10px;
   }
   .hudson-entry-title {
-    font-size: 0.82rem;
+    font-size: 1.05rem;
   }
   .hudson-entry-cat {
-    font-size: 0.62rem;
+    font-size: 0.8rem;
   }
 }
 

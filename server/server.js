@@ -35,8 +35,20 @@ app.get('/api/debug-env', (req, res) => {
     });
 });
 
-// Serve static files
-app.use(express.static(path.join(__dirname, '..', 'public')));
+// Serve static files with smart caching headers to minimize origin transfer
+app.use(express.static(path.join(__dirname, '..', 'public'), {
+    etag: true,
+    lastModified: true,
+    setHeaders: (res, filePath) => {
+        if (/\.(webp|png|jpg|jpeg|gif|svg|ico|woff|woff2|ttf)$/i.test(filePath)) {
+            res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+        } else if (/\.(css|js)$/i.test(filePath)) {
+            res.setHeader('Cache-Control', 'public, max-age=2592000, stale-while-revalidate=86400');
+        } else if (/\.html$/i.test(filePath)) {
+            res.setHeader('Cache-Control', 'public, max-age=0, must-revalidate');
+        }
+    }
+}));
 
 // Ensure upload directories exist
 const uploadDir = path.join(__dirname, '..', 'public', 'uploads', 'products');

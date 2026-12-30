@@ -32,13 +32,13 @@ function renderHomePage() {
           <h2 class="hudson-display-title">Our Outcomes.</h2>
         </div>
 
-        <!-- Hudson 2-Column Folio Entries Grid (6 Outcomes) -->
+        <!-- Hudson Folio Entries Grid (6 Outcomes) -->
         <div class="hudson-folio-entries">
           <!-- Entry 01: Zabbro Digital Solutions -->
           <div class="hudson-entry reveal-item" style="--stagger:0">
             <a href="/digital-solutions/" class="hudson-entry-link hudson-entry-logo" aria-label="Zabbro Digital Solutions">
               <div class="hudson-entry-thumb">
-                <img src="/images/outcomes/zabbro_digital_solutions_2k_white.png" alt="Zabbro Digital Solutions" loading="lazy">
+                <img src="/images/outcomes/zabbro_digital_solutions_white.webp" alt="Zabbro Digital Solutions" width="900" height="900" loading="lazy" decoding="async">
               </div>
               <div class="hudson-entry-info">
                 <h4 class="hudson-entry-title">Zabbro Digital Solutions</h4>
@@ -51,7 +51,7 @@ function renderHomePage() {
           <div class="hudson-entry reveal-item" style="--stagger:1">
             <a href="#/about#contact" class="hudson-entry-link hudson-entry-logo" aria-label="Zabbro AI and Robotics">
               <div class="hudson-entry-thumb">
-                <img src="/images/outcomes/zabbro_ai_and_robotics_2k_white.png" alt="Zabbro AI and Robotics" loading="lazy">
+                <img src="/images/outcomes/zabbro_ai_and_robotics_white.webp" alt="Zabbro AI and Robotics" width="900" height="900" loading="lazy" decoding="async">
               </div>
               <div class="hudson-entry-info">
                 <h4 class="hudson-entry-title">Zabbro AI and Robotics</h4>
@@ -64,7 +64,7 @@ function renderHomePage() {
           <div class="hudson-entry reveal-item" style="--stagger:2">
             <a href="#/commerce" class="hudson-entry-link hudson-entry-logo" aria-label="Zabbro Lifestyle Products">
               <div class="hudson-entry-thumb">
-                <img src="/images/outcomes/zabbro_lifestyle_products_2k_white.png" alt="Zabbro Lifestyle Products" loading="lazy">
+                <img src="/images/outcomes/zabbro_lifestyle_products_white.webp" alt="Zabbro Lifestyle Products" width="900" height="900" loading="lazy" decoding="async">
               </div>
               <div class="hudson-entry-info">
                 <h4 class="hudson-entry-title">Zabbro Lifestyle Products</h4>
@@ -77,7 +77,7 @@ function renderHomePage() {
           <div class="hudson-entry reveal-item" style="--stagger:3">
             <div class="hudson-entry-link hudson-entry-locked" tabindex="0">
               <div class="hudson-entry-thumb">
-                <img src="/images/outcomes/hudson-cs3.jpg" alt="Zabbro Learning - Coming Soon" loading="lazy">
+                <img src="/images/outcomes/hudson-cs3.webp" alt="Zabbro Learning - Coming Soon" width="750" height="750" loading="lazy" decoding="async">
               </div>
               <div class="hudson-entry-info">
                 <h4 class="hudson-entry-title">Zabbro Learning</h4>
@@ -90,7 +90,7 @@ function renderHomePage() {
           <div class="hudson-entry reveal-item" style="--stagger:4">
             <div class="hudson-entry-link hudson-entry-locked" tabindex="0">
               <div class="hudson-entry-thumb">
-                <img src="/images/outcomes/hudson-cs3.jpg" alt="Zabbro RPT - Coming Soon" loading="lazy">
+                <img src="/images/outcomes/hudson-cs3.webp" alt="Zabbro RPT - Coming Soon" width="750" height="750" loading="lazy" decoding="async">
               </div>
               <div class="hudson-entry-info">
                 <h4 class="hudson-entry-title">Zabbro RPT</h4>
@@ -103,7 +103,7 @@ function renderHomePage() {
           <div class="hudson-entry reveal-item" style="--stagger:5">
             <div class="hudson-entry-link hudson-entry-locked" tabindex="0">
               <div class="hudson-entry-thumb">
-                <img src="/images/outcomes/hudson-cs3.jpg" alt="Zabbro Software Products - Coming Soon" loading="lazy">
+                <img src="/images/outcomes/hudson-cs3.webp" alt="Zabbro Software Products - Coming Soon" width="750" height="750" loading="lazy" decoding="async">
               </div>
               <div class="hudson-entry-info">
                 <h4 class="hudson-entry-title">Zabbro Software Products</h4>

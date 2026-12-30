@@ -48,19 +48,49 @@
         },
         {
             "src": "/digital-solutions/",
-            "dest": "public/digital-solutions/index.html"
+            "dest": "public/digital-solutions/index.html",
+            "headers": {
+                "Cache-Control": "public, max-age=0, must-revalidate"
+            }
+        },
+        {
+            "src": "/digital-solutions/(img|fonts|js)/(.*)",
+            "dest": "public/digital-solutions/$1/$2",
+            "headers": {
+                "Cache-Control": "public, max-age=31536000, immutable"
+            }
+        },
+        {
+            "src": "/digital-solutions/styles.css",
+            "dest": "public/digital-solutions/styles.css",
+            "headers": {
+                "Cache-Control": "public, max-age=31536000, immutable"
+            }
         },
         {
             "src": "/digital-solutions/(.*)",
             "dest": "public/digital-solutions/$1"
         },
         {
+            "src": "/images/(.*)",
+            "dest": "public/images/$1",
+            "headers": {
+                "Cache-Control": "public, max-age=31536000, immutable"
+            }
+        },
+        {
             "src": "/uploads/(.*)",
-            "dest": "public/uploads/$1"
+            "dest": "public/uploads/$1",
+            "headers": {
+                "Cache-Control": "public, max-age=604800, stale-while-revalidate=86400"
+            }
         },
         {
             "src": "/(css|js)/(.*)",
-            "dest": "public/$1/$2"
+            "dest": "public/$1/$2",
+            "headers": {
+                "Cache-Control": "public, max-age=2592000, stale-while-revalidate=86400"
+            }
         },
         {
             "src": "/robots.txt",
@@ -75,12 +105,25 @@
             "dest": "public/manifest.json"
         },
         {
-            "src": "/(.*\\.(html|ico|png|jpg|jpeg|svg|webp|gif|xml|txt|json|webmanifest))",
-            "dest": "public/$1"
+            "src": "/(.*\\.(ico|png|jpg|jpeg|svg|webp|gif|woff|woff2|ttf))",
+            "dest": "public/$1",
+            "headers": {
+                "Cache-Control": "public, max-age=31536000, immutable"
+            }
+        },
+        {
+            "src": "/(.*\\.(html|xml|txt|json|webmanifest))",
+            "dest": "public/$1",
+            "headers": {
+                "Cache-Control": "public, max-age=0, must-revalidate"
+            }
         },
         {
             "src": "/(.*)",
-            "dest": "public/index.html"
+            "dest": "public/index.html",
+            "headers": {
+                "Cache-Control": "public, max-age=0, must-revalidate"
+            }
         }
     ]
 }
