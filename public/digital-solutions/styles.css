@@ -544,42 +544,67 @@ a:hover,a:focus{color: #003380}
 .testimonial-avatar{width:60px;height:60px;border-radius:0.5em;background:linear-gradient(135deg,#0047ab 0%,#1d6ae5 100%);color:#fff;font-family:Butler,sans-serif;font-weight:700;font-size:1.15rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;letter-spacing:0.03em}
 .testimonial-stars{color:#f59e0b;font-size:0.85rem;letter-spacing:2px;margin-bottom:0.6rem}
 
-/* Mobile Hero Carousel — Moderate, balanced height (overrides HTML height="810") */
+/* Mobile Hero Carousel & Navbar Polish */
 @media (max-width: 991.98px) {
+  .navbar-dark {
+    padding: 12px 20px !important;
+    background: #ffffff;
+    border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  }
+  .navbar-dark .navbar-brand img {
+    filter: brightness(0) saturate(100%) invert(17%) sepia(83%) saturate(3400%) hue-rotate(210deg) brightness(80%) contrast(102%);
+    height: 32px !important;
+    width: auto;
+  }
   #header-carousel .carousel-item > img {
     width: 100%;
-    height: 500px;
+    height: 460px;
     object-fit: cover;
     object-position: center;
   }
 }
 @media (max-width: 767.98px) {
   #header-carousel .carousel-item > img {
-    height: 410px;
+    height: 400px;
   }
   #header-carousel .carousel-caption {
-    padding: 1.25rem 1rem;
+    padding: 1.5rem 2.75rem !important;
   }
   #header-carousel .carousel-caption h3 {
-    font-size: 0.9rem;
-    letter-spacing: 0.08em;
-    margin-bottom: 0.55rem !important;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.5rem !important;
   }
   #header-carousel .carousel-caption h1 {
-    font-size: 1.55rem !important;
-    line-height: 1.25;
-    margin-bottom: 1rem !important;
+    font-size: 1.5rem !important;
+    line-height: 1.28;
+    margin-bottom: 1.1rem !important;
+  }
+  #header-carousel .carousel-caption .d-flex {
+    gap: 0.65rem !important;
   }
   #header-carousel .carousel-caption .btn {
-    padding: 0.6rem 1.25rem;
-    font-size: 0.85rem;
+    padding: 0.58rem 1.15rem;
+    font-size: 0.82rem;
+  }
+  #header-carousel .carousel-control-prev-icon,
+  #header-carousel .carousel-control-next-icon {
+    width: 2rem;
+    height: 2rem;
   }
 }
 @media (max-width: 480px) {
   #header-carousel .carousel-item > img {
     height: 350px;
   }
+  #header-carousel .carousel-caption {
+    padding: 1.25rem 2.35rem !important;
+  }
   #header-carousel .carousel-caption h1 {
-    font-size: 1.38rem !important;
+    font-size: 1.32rem !important;
+  }
+  #header-carousel .carousel-caption .btn {
+    padding: 0.5rem 0.95rem;
+    font-size: 0.78rem;
   }
 }

@@ -54,7 +54,14 @@
             }
         },
         {
-            "src": "/digital-solutions/(img|fonts|js)/(.*)",
+            "src": "/digital-solutions/js/(.*)",
+            "dest": "public/digital-solutions/js/$1",
+            "headers": {
+                "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800"
+            }
+        },
+        {
+            "src": "/digital-solutions/(img|fonts)/(.*)",
             "dest": "public/digital-solutions/$1/$2",
             "headers": {
                 "Cache-Control": "public, max-age=31536000, immutable"
@@ -64,7 +71,7 @@
             "src": "/digital-solutions/styles.css",
             "dest": "public/digital-solutions/styles.css",
             "headers": {
-                "Cache-Control": "public, max-age=31536000, immutable"
+                "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800"
             }
         },
         {
