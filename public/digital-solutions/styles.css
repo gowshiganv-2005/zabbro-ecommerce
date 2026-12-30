@@ -499,8 +499,8 @@ a:hover,a:focus{color: #003380}
 .works-arc-title{color:#0f172a;font-family:Butler,sans-serif;font-weight:700;font-size:0.95rem;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .works-arc-tag{font-size:0.65rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#0047ab;background:rgba(0,71,171,0.08);padding:0.22rem 0.6rem;border-radius:999px;white-space:nowrap;flex-shrink:0}
 @media (hover: hover) and (pointer: fine){.works-arc-card:hover .works-arc-shot img{transform:scale(1.04)}}
-@media (max-width:1023.98px){.works-arc-viewport{height:310px}.works-arc-card{width:270px;height:230px;border-radius:14px}.works-arc-meta{padding:0.6rem 0.85rem}.works-arc-title{font-size:0.88rem}.works-arc-tag{font-size:0.6rem}}
-@media (max-width:639.98px){.works-arc-viewport{height:400px}.works-arc-card{width:270px;height:325px;border-radius:16px}.works-arc-meta{padding:0.7rem 0.9rem}.works-arc-title{font-size:0.92rem}.works-arc-tag{display:inline-flex;font-size:0.62rem}}
+@media (max-width:1023.98px){.works-arc-viewport{height:290px}.works-arc-card{width:270px;height:202px;border-radius:14px}.works-arc-meta{padding:0.55rem 0.8rem}.works-arc-title{font-size:0.85rem}.works-arc-tag{display:inline-flex;font-size:0.6rem}}
+@media (max-width:639.98px){.works-arc-viewport{height:235px}.works-arc-card{width:220px;height:168px;border-radius:12px}.works-arc-meta{padding:0.42rem 0.65rem}.works-arc-title{font-size:0.74rem}.works-arc-tag{display:inline-flex;font-size:0.5rem;padding:0.16rem 0.45rem}}
 @media (prefers-reduced-motion:reduce){.works-arc-viewport{overflow-x:auto;justify-content:flex-start;padding:1rem}.works-arc-track{position:static;display:flex;gap:1rem;width:max-content}.works-arc-card{position:relative;transform:none !important;opacity:1 !important;visibility:visible !important}}
 
 /* GSAP Scroll Progress Bar */
