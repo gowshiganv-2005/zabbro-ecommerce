@@ -31,14 +31,8 @@
                 break;
             case 'digital-solutions':
             case 'services':
-                setActiveNav('zds');
-                if (window.SEO) SEO.update({
-                    title: 'Zabbro Digital Solutions — Websites, AI, Data & Automation',
-                    description: 'Explore Zabbro Digital Solutions. Custom websites, intelligent AI models, data analytics, and chatbot automations.',
-                    canonicalPath: '#/digital-solutions'
-                });
-                renderServicesPage();
-                break;
+                window.location.href = '/digital-solutions/';
+                return;
             case 'commerce':
                 setActiveNav('zec');
                 if (window.SEO) SEO.update({

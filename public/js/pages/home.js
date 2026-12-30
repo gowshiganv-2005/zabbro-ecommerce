@@ -25,20 +25,20 @@ function renderHomePage() {
     </section>
 
     <!-- Section: Our Outcomes (Hudson Inspired Folio Layout) -->
-    <section class="section hudson-outcomes-section" id="exclusive-outcomes-section" aria-label="ZABBRO Outcomes">
+    <section class="section hudson-outcomes-section anim-outcomes" id="exclusive-outcomes-section" aria-label="ZABBRO Outcomes">
       <div class="container">
         <!-- Hudson Style Section Header with large data-num="01" -->
-        <div class="hudson-section-header" data-num="01">
+        <div class="hudson-section-header reveal-item" data-num="01">
           <h2 class="hudson-display-title">Our Outcomes.</h2>
         </div>
 
-        <!-- Hudson 2-Column Folio Entries Grid -->
+        <!-- Hudson 2-Column Folio Entries Grid (6 Outcomes) -->
         <div class="hudson-folio-entries">
           <!-- Entry 01: Zabbro Digital Solutions -->
-          <div class="hudson-entry">
-            <a href="#/digital-solutions" class="hudson-entry-link" aria-label="Zabbro Digital Solutions">
+          <div class="hudson-entry reveal-item" style="--stagger:0">
+            <a href="/digital-solutions/" class="hudson-entry-link hudson-entry-logo" aria-label="Zabbro Digital Solutions">
               <div class="hudson-entry-thumb">
-                <img src="/images/outcomes/hudson-wb2.jpg" alt="Zabbro Digital Solutions" loading="lazy">
+                <img src="/images/outcomes/zabbro_digital_solutions_2k_white.png" alt="Zabbro Digital Solutions" loading="lazy">
               </div>
               <div class="hudson-entry-info">
                 <h4 class="hudson-entry-title">Zabbro Digital Solutions</h4>
@@ -47,34 +47,47 @@ function renderHomePage() {
             </a>
           </div>
 
-          <!-- Entry 02: Zabbro Commerce -->
-          <div class="hudson-entry">
-            <a href="#/commerce" class="hudson-entry-link" aria-label="Zabbro Commerce">
+          <!-- Entry 02: Zabbro AI and Robotics -->
+          <div class="hudson-entry reveal-item" style="--stagger:1">
+            <a href="#/about#contact" class="hudson-entry-link hudson-entry-logo" aria-label="Zabbro AI and Robotics">
               <div class="hudson-entry-thumb">
-                <img src="/images/outcomes/zabbro-commerce-store.jpg" alt="Zabbro Commerce" loading="lazy">
+                <img src="/images/outcomes/zabbro_ai_and_robotics_2k_white.png" alt="Zabbro AI and Robotics" loading="lazy">
               </div>
               <div class="hudson-entry-info">
-                <h4 class="hudson-entry-title">Zabbro Commerce</h4>
-                <div class="hudson-entry-cat">Empowering Online Brands &amp; Digital Store</div>
+                <h4 class="hudson-entry-title">Zabbro AI and Robotics</h4>
+                <div class="hudson-entry-cat">Intelligent Systems, Automation &amp; Robotics Innovation</div>
               </div>
             </a>
           </div>
 
-          <!-- Entry 03: WhatsApp Automations -->
-          <div class="hudson-entry">
-            <div class="hudson-entry-link hudson-entry-locked" tabindex="0">
+          <!-- Entry 03: Zabbro Lifestyle Products -->
+          <div class="hudson-entry reveal-item" style="--stagger:2">
+            <a href="#/commerce" class="hudson-entry-link hudson-entry-logo" aria-label="Zabbro Lifestyle Products">
               <div class="hudson-entry-thumb">
-                <img src="/images/outcomes/hudson-cs3.jpg" alt="WhatsApp Automations - Coming Soon" loading="lazy">
+                <img src="/images/outcomes/zabbro_lifestyle_products_2k_white.png" alt="Zabbro Lifestyle Products" loading="lazy">
               </div>
               <div class="hudson-entry-info">
-                <h4 class="hudson-entry-title">WhatsApp Automations</h4>
-                <div class="hudson-entry-cat">Seamless Business Communication &amp; Digital Presence</div>
+                <h4 class="hudson-entry-title">Zabbro Lifestyle Products</h4>
+                <div class="hudson-entry-cat">Curated Apparel, Decor &amp; Everyday Essentials</div>
+              </div>
+            </a>
+          </div>
+
+          <!-- Entry 04: Zabbro Learning (Coming Soon) -->
+          <div class="hudson-entry reveal-item" style="--stagger:3">
+            <div class="hudson-entry-link hudson-entry-locked" tabindex="0">
+              <div class="hudson-entry-thumb">
+                <img src="/images/outcomes/hudson-cs3.jpg" alt="Zabbro Learning - Coming Soon" loading="lazy">
+              </div>
+              <div class="hudson-entry-info">
+                <h4 class="hudson-entry-title">Zabbro Learning</h4>
+                <div class="hudson-entry-cat">Skill-Building Courses, Tech Mentorship &amp; Education</div>
               </div>
             </div>
           </div>
 
-          <!-- Entry 04: Zabbro RPT -->
-          <div class="hudson-entry">
+          <!-- Entry 05: Zabbro RPT (Coming Soon) -->
+          <div class="hudson-entry reveal-item" style="--stagger:4">
             <div class="hudson-entry-link hudson-entry-locked" tabindex="0">
               <div class="hudson-entry-thumb">
                 <img src="/images/outcomes/hudson-cs3.jpg" alt="Zabbro RPT - Coming Soon" loading="lazy">
@@ -85,23 +98,36 @@ function renderHomePage() {
               </div>
             </div>
           </div>
+
+          <!-- Entry 06: Zabbro Software Products (Coming Soon) -->
+          <div class="hudson-entry reveal-item" style="--stagger:5">
+            <div class="hudson-entry-link hudson-entry-locked" tabindex="0">
+              <div class="hudson-entry-thumb">
+                <img src="/images/outcomes/hudson-cs3.jpg" alt="Zabbro Software Products - Coming Soon" loading="lazy">
+              </div>
+              <div class="hudson-entry-info">
+                <h4 class="hudson-entry-title">Zabbro Software Products</h4>
+                <div class="hudson-entry-cat">Scalable SaaS Tools &amp; Custom Software Suites</div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Section 02: Our Achievements (Hudson Number Counters) -->
-    <section class="section hudson-achievements-section" id="achievements-section" aria-label="ZABBRO Achievements">
+    <section class="section hudson-achievements-section anim-achievements" id="achievements-section" aria-label="ZABBRO Achievements">
       <div class="container">
         <!-- Hudson Style Section Header with large data-num="02" -->
-        <div class="hudson-section-header" data-num="02">
+        <div class="hudson-section-header reveal-item" data-num="02">
           <h2 class="hudson-display-title">Our Achievements.</h2>
         </div>
 
         <!-- 2x2 Counter Grid from Hudson -->
         <div class="hudson-counter-grid">
           <!-- Counter Item 1: Happy Customers -->
-          <div class="hudson-counter-item">
-            <div class="hudson-counter-num">80<span>+</span></div>
+          <div class="hudson-counter-item reveal-item from-left" style="--stagger:0">
+            <div class="hudson-counter-num" data-target="80" data-suffix="+">80<span>+</span></div>
             <h5 class="hudson-counter-title">Happy Customers</h5>
             <p class="hudson-counter-desc">
               Trusted by fast-growing enterprises, visionary entrepreneurs, and global consumers who rely on ZABBRO quality every single day.
@@ -109,8 +135,8 @@ function renderHomePage() {
           </div>
 
           <!-- Counter Item 2: Projects Completed -->
-          <div class="hudson-counter-item">
-            <div class="hudson-counter-num">120<span>+</span></div>
+          <div class="hudson-counter-item reveal-item from-right" style="--stagger:1">
+            <div class="hudson-counter-num" data-target="120" data-suffix="+">120<span>+</span></div>
             <h5 class="hudson-counter-title">Projects Completed</h5>
             <p class="hudson-counter-desc">
               High-impact websites, full-stack web applications, AI automation tools, and custom digital systems delivered on schedule.
@@ -118,8 +144,8 @@ function renderHomePage() {
           </div>
 
           <!-- Counter Item 3: Lines of Code -->
-          <div class="hudson-counter-item">
-            <div class="hudson-counter-num">23k<span>+</span></div>
+          <div class="hudson-counter-item reveal-item from-left" style="--stagger:2">
+            <div class="hudson-counter-num" data-target="23" data-suffix="k+">23k<span>+</span></div>
             <h5 class="hudson-counter-title">Lines of Code</h5>
             <p class="hudson-counter-desc">
               Clean, modular, and maintainable software architecture engineered with state-of-the-art frameworks and industry best practices.
@@ -127,8 +153,8 @@ function renderHomePage() {
           </div>
 
           <!-- Counter Item 4: Positive Feedback -->
-          <div class="hudson-counter-item">
-            <div class="hudson-counter-num">85<span>+</span></div>
+          <div class="hudson-counter-item reveal-item from-right" style="--stagger:3">
+            <div class="hudson-counter-num" data-target="85" data-suffix="+">85<span>+</span></div>
             <h5 class="hudson-counter-title">Positive Feedback</h5>
             <p class="hudson-counter-desc">
               Consistently rated with top satisfaction scores across product durability, web craft, communication, and post-launch support.
@@ -139,29 +165,29 @@ function renderHomePage() {
     </section>
 
     <!-- Brand Trust & Values Section (E-E-A-T On-Page Signals) -->
-    <section class="section" style="background:var(--white);padding-top:50px;padding-bottom:50px" aria-label="Why Shop with ZABBRO">
+    <section class="section anim-why-choose" id="why-choose-section" style="background:var(--white);padding-top:50px;padding-bottom:50px" aria-label="Why Shop with ZABBRO">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal-item">
           <div class="section-label">The ZABBRO Standard</div>
           <h2 class="section-title">Why Choose ZABBRO?</h2>
           <p class="section-subtitle">We merge thoughtful physical craftsmanship with innovative digital systems.</p>
         </div>
         <div class="about-grid" style="margin-bottom:0">
-          <div class="about-card fade-in" style="animation-delay:.1s">
+          <div class="about-card reveal-item" style="--stagger:0">
             <div class="about-card-icon">
               <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
             <h3>100% Quality Guaranteed</h3>
             <p>Every product undergoes stringent multi-tier quality checks. From fabric density to code precision, excellence is our baseline.</p>
           </div>
-          <div class="about-card fade-in" style="animation-delay:.2s">
+          <div class="about-card reveal-item" style="--stagger:1">
             <div class="about-card-icon">
               <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
             </div>
             <h3>Worldwide Express Shipping</h3>
             <p>Fast, tracked global delivery to over 50 countries. Domestic Indian orders reach your doorstep within 3-5 business days.</p>
           </div>
-          <div class="about-card fade-in" style="animation-delay:.3s">
+          <div class="about-card reveal-item" style="--stagger:2">
             <div class="about-card-icon">
               <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
             </div>
@@ -173,48 +199,48 @@ function renderHomePage() {
     </section>
 
     <!-- Interactive FAQ Section (Schema.org FAQPage Rich Snippet) -->
-    <section class="section" id="faq-section" aria-label="Frequently Asked Questions about ZABBRO">
+    <section class="section anim-faq" id="faq-section" aria-label="Frequently Asked Questions about ZABBRO">
       <div class="container" style="max-width:900px">
-        <div class="section-header">
+        <div class="section-header reveal-item">
           <div class="section-label">Got Questions?</div>
           <h2 class="section-title">Frequently Asked Questions</h2>
           <p class="section-subtitle">Everything you need to know about ZABBRO products, digital services, and ordering.</p>
         </div>
         <div class="faq-accordion" style="display:flex;flex-direction:column;gap:16px">
-          <details class="faq-item" style="background:var(--white);padding:20px 24px;border-radius:var(--radius-md);border:1px solid var(--border);cursor:pointer">
+          <details class="faq-item reveal-item from-left" style="--stagger:0;background:var(--white);padding:20px 24px;border-radius:var(--radius-md);border:1px solid var(--border);cursor:pointer">
             <summary style="font-weight:600;font-size:1.05rem;color:var(--text-primary);list-style:none;display:flex;justify-content:space-between;align-items:center">
               <span>What is ZABBRO and what do you offer?</span>
-              <span style="font-size:1.2rem;color:var(--text-muted)">+</span>
+              <span class="faq-plus" style="font-size:1.2rem;color:var(--text-muted)">+</span>
             </summary>
             <p style="margin-top:12px;color:var(--text-secondary);line-height:1.6;font-size:.95rem">
               ZABBRO (operated by Zabbro Digital Solutions &amp; Zabbro Group of Companies) is a technology and premium lifestyle platform offering custom website development, AI &amp; chatbot solutions, luxury apparel, tech accessories, and smart products with global shipping.
             </p>
           </details>
 
-          <details class="faq-item" style="background:var(--white);padding:20px 24px;border-radius:var(--radius-md);border:1px solid var(--border);cursor:pointer">
+          <details class="faq-item reveal-item from-right" style="--stagger:1;background:var(--white);padding:20px 24px;border-radius:var(--radius-md);border:1px solid var(--border);cursor:pointer">
             <summary style="font-weight:600;font-size:1.05rem;color:var(--text-primary);list-style:none;display:flex;justify-content:space-between;align-items:center">
               <span>How long does delivery take for ZABBRO orders?</span>
-              <span style="font-size:1.2rem;color:var(--text-muted)">+</span>
+              <span class="faq-plus" style="font-size:1.2rem;color:var(--text-muted)">+</span>
             </summary>
             <p style="margin-top:12px;color:var(--text-secondary);line-height:1.6;font-size:.95rem">
               We deliver worldwide with express tracked shipping. Domestic deliveries within India typically take 3 to 5 business days, while international shipments arrive within 7 to 12 business days.
             </p>
           </details>
 
-          <details class="faq-item" style="background:var(--white);padding:20px 24px;border-radius:var(--radius-md);border:1px solid var(--border);cursor:pointer">
+          <details class="faq-item reveal-item from-left" style="--stagger:2;background:var(--white);padding:20px 24px;border-radius:var(--radius-md);border:1px solid var(--border);cursor:pointer">
             <summary style="font-weight:600;font-size:1.05rem;color:var(--text-primary);list-style:none;display:flex;justify-content:space-between;align-items:center">
               <span>How can I order custom software, web design, or AI workflows?</span>
-              <span style="font-size:1.2rem;color:var(--text-muted)">+</span>
+              <span class="faq-plus" style="font-size:1.2rem;color:var(--text-muted)">+</span>
             </summary>
             <p style="margin-top:12px;color:var(--text-secondary);line-height:1.6;font-size:.95rem">
               You can explore our Website, AI, and Automation service collections directly through our store or reach out through our Contact page for customized enterprise requirements.
             </p>
           </details>
 
-          <details class="faq-item" style="background:var(--white);padding:20px 24px;border-radius:var(--radius-md);border:1px solid var(--border);cursor:pointer">
+          <details class="faq-item reveal-item from-right" style="--stagger:3;background:var(--white);padding:20px 24px;border-radius:var(--radius-md);border:1px solid var(--border);cursor:pointer">
             <summary style="font-weight:600;font-size:1.05rem;color:var(--text-primary);list-style:none;display:flex;justify-content:space-between;align-items:center">
               <span>What is your return and refund policy?</span>
-              <span style="font-size:1.2rem;color:var(--text-muted)">+</span>
+              <span class="faq-plus" style="font-size:1.2rem;color:var(--text-muted)">+</span>
             </summary>
             <p style="margin-top:12px;color:var(--text-secondary);line-height:1.6;font-size:.95rem">
               We offer a 30-day hassle-free return window on physical lifestyle and accessory products. If you are not satisfied, our support team will guide you through an easy return process.
@@ -264,9 +290,68 @@ function renderHomePage() {
 
   loadHomeData();
   initHeroParallax();
+  initHomeScrollAnimations();
   if (typeof lucide !== 'undefined' && lucide.createIcons) {
     lucide.createIcons();
   }
+}
+
+/** Smooth, distinct scroll-reveal animations + achievement count-up */
+function initHomeScrollAnimations() {
+  const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const items = document.querySelectorAll('.anim-outcomes .reveal-item, .anim-achievements .reveal-item, .anim-why-choose .reveal-item, .anim-faq .reveal-item');
+
+  if (!items.length) return;
+
+  if (prefersReduced || !('IntersectionObserver' in window)) {
+    items.forEach(el => el.classList.add('is-visible'));
+    return;
+  }
+
+  function animateCounter(el) {
+    if (el.dataset.counted) return;
+    el.dataset.counted = 'true';
+    const target = parseInt(el.dataset.target, 10);
+    const suffix = el.dataset.suffix || '';
+    if (isNaN(target)) return;
+
+    const duration = 1400;
+    const startTime = performance.now();
+
+    function step(now) {
+      const progress = Math.min((now - startTime) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3); // easeOutCubic
+      const current = Math.round(eased * target);
+      if (suffix === 'k+') {
+        el.innerHTML = `${current}k<span>+</span>`;
+      } else {
+        el.innerHTML = `${current}<span>${suffix}</span>`;
+      }
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      }
+    }
+
+    requestAnimationFrame(step);
+  }
+
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        const counter = entry.target.querySelector('.hudson-counter-num[data-target]');
+        if (counter) {
+          setTimeout(() => animateCounter(counter), 180);
+        }
+        obs.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.12,
+    rootMargin: '0px 0px -30px 0px'
+  });
+
+  items.forEach(el => observer.observe(el));
 }
 
 /** Parallax scroll effect for hero background */

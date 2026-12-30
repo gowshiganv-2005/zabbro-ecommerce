@@ -40,6 +40,21 @@
             "dest": "server/server.js"
         },
         {
+            "src": "/digital-solutions",
+            "status": 308,
+            "headers": {
+                "Location": "/digital-solutions/"
+            }
+        },
+        {
+            "src": "/digital-solutions/",
+            "dest": "public/digital-solutions/index.html"
+        },
+        {
+            "src": "/digital-solutions/(.*)",
+            "dest": "public/digital-solutions/$1"
+        },
+        {
             "src": "/uploads/(.*)",
             "dest": "public/uploads/$1"
         },
